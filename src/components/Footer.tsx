@@ -87,7 +87,20 @@ export function Footer() {
         </div>
 
         <div className="mt-10 pt-8 border-t border-border flex flex-col sm:flex-row justify-between gap-4 text-xs text-text-tertiary">
-          <span>© {new Date().getFullYear()} Gustavo Struve Consultoría Integral. Todos los derechos reservados.</span>
+          <span>
+            © {new Date().getFullYear()} Gustavo Struve Consultoría Integral. Todos los derechos reservados.
+            <span className="block mt-1">
+              Marketing e IA para clínicas:{" "}
+            <a
+              href="https://struvemkt.com/"
+              target="_blank"
+              rel="noopener"
+              className="underline underline-offset-2 hover:text-text-primary transition-colors"
+            >
+              Struve MKT
+            </a>
+            </span>
+          </span>
           <span>{site.domain} · {site.location}</span>
         </div>
       </div>
