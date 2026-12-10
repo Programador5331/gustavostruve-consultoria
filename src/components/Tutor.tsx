@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Check, Mic, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Mic, X } from "lucide-react";
 import { about, site, tutor } from "@/lib/content";
 import { Reveal, RevealGroup, revealItem } from "@/components/ui/Reveal";
 import { openTutorWidget } from "@/components/TutorWidget";
@@ -315,6 +315,31 @@ export function Tutor() {
                       />
                     </span>
                   </Link>
+                </motion.div>
+                <motion.div variants={revealItem} className="sm:col-span-2">
+                  <a
+                    href={site.struvemktUrl}
+                    target="_blank"
+                    rel="noopener"
+                    className="group block h-full rounded-2xl border border-border bg-bg-elevated p-6 hover:border-border-strong hover:bg-surface transition-colors"
+                  >
+                    <div className="text-xs font-semibold uppercase tracking-wide text-violet">
+                      Struve MKT
+                    </div>
+                    <div className="mt-3 text-lg font-bold tracking-tight">
+                      Agencia de IA para clínicas
+                    </div>
+                    <p className="mt-2 text-sm text-text-secondary leading-relaxed">
+                      Web que convierte, bot de WhatsApp con IA, CRM y automatizaciones que llenan tu agenda, con los datos de tus pacientes protegidos desde el diseño.
+                    </p>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                      Visitar Struve MKT
+                      <ArrowUpRight
+                        size={15}
+                        className="duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      />
+                    </span>
+                  </a>
                 </motion.div>
               </RevealGroup>
             </div>
