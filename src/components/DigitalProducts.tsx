@@ -12,7 +12,7 @@ export function DigitalProducts() {
       <div className="mx-auto max-w-6xl px-6 lg:px-10">
         <Reveal>
           <p className="text-sm font-semibold tracking-[0.14em] uppercase text-amber mb-4">
-            03 — Productos Digitales
+            04 — Productos Digitales
           </p>
           <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight max-w-2xl text-balance">
             Formación práctica, a tu propio ritmo.

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { nav, site, whatsappLink } from "@/lib/content";
 
 export function Nav() {
@@ -44,7 +44,7 @@ export function Nav() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-8">
+        <nav className="hidden xl:flex items-center gap-8">
           {nav.map((item) => (
             <a
               key={item.href}
@@ -56,7 +56,16 @@ export function Nav() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden xl:flex items-center gap-3">
+          <a
+            href={site.struvemktUrl}
+            target="_blank"
+            rel="noopener"
+            className="inline-flex items-center gap-1.5 rounded-full border border-violet/40 px-4 py-2.5 text-sm font-semibold text-violet hover:bg-violet/10 active:scale-[0.97] transition-[background-color,transform] duration-150"
+          >
+            Struve MKT
+            <ArrowUpRight size={14} />
+          </a>
           <a
             href={whatsappLink("Hola Gustavo, quisiera conversar sobre una consultoría.")}
             target="_blank"
@@ -69,7 +78,7 @@ export function Nav() {
 
         <button
           onClick={() => setOpen(true)}
-          className="lg:hidden p-2 -mr-2 text-text-primary"
+          className="xl:hidden p-2 -mr-2 text-text-primary"
           aria-label="Abrir menú"
         >
           <Menu size={24} />
@@ -83,7 +92,7 @@ export function Nav() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-0 z-50 bg-bg lg:hidden"
+            className="fixed inset-0 z-50 bg-bg xl:hidden"
           >
             <div className="flex items-center justify-between px-6 h-18 py-4 border-b border-border">
               <span className="font-semibold">Menú</span>
@@ -106,10 +115,19 @@ export function Nav() {
                 </motion.a>
               ))}
               <a
+                href={site.struvemktUrl}
+                target="_blank"
+                rel="noopener"
+                className="mt-6 inline-flex items-center justify-center gap-1.5 rounded-full border border-violet/40 px-5 py-3.5 text-sm font-semibold text-violet active:scale-[0.97] transition-transform duration-150"
+              >
+                Struve MKT · IA para clínicas
+                <ArrowUpRight size={15} />
+              </a>
+              <a
                 href={whatsappLink("Hola Gustavo, quisiera conversar sobre una consultoría.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-teal px-5 py-3.5 text-sm font-semibold text-[#04140f] active:scale-[0.97] transition-transform duration-150"
+                className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-teal px-5 py-3.5 text-sm font-semibold text-[#04140f] active:scale-[0.97] transition-transform duration-150"
               >
                 Escribir por WhatsApp
               </a>

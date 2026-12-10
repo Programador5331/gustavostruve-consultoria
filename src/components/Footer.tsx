@@ -90,7 +90,7 @@ export function Footer() {
           <span>
             © {new Date().getFullYear()} Gustavo Struve Consultoría Integral. Todos los derechos reservados.
             <span className="block mt-1">
-              Marketing e IA para clínicas:{" "}
+              IA y marketing para clínicas:{" "}
             <a
               href="https://struvemkt.com/"
               target="_blank"

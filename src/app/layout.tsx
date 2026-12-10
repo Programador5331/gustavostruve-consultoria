@@ -22,11 +22,13 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://gustavostruve.com"),
   title: "Gustavo Struve — Consultoría Integral en Gestión de Salud",
   description:
-    "Consultoría estratégica en gestión de salud, KliniQ 24/7 (software de gestión clínica) y formación digital. Resultados medibles, sin grandes inversiones.",
+    "Consultoría estratégica en gestión de salud, KliniQ 24/7 (software de gestión clínica), Struve MKT (IA y marketing para clínicas) y formación digital. Resultados medibles, sin grandes inversiones.",
   keywords: [
     "consultoría en salud",
     "gestión clínica",
     "KliniQ 24/7",
+    "inteligencia artificial para clínicas",
+    "marketing para clínicas Ecuador",
     "consultoría hospitalaria Ecuador",
     "Gustavo Struve",
   ],
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Gustavo Struve — Consultoría Integral en Gestión de Salud",
     description:
-      "Consultoría estratégica en gestión de salud, KliniQ 24/7 y formación digital. Resultados medibles, sin grandes inversiones.",
+      "Consultoría estratégica en gestión de salud, KliniQ 24/7, Struve MKT (IA y marketing para clínicas) y formación digital. Resultados medibles, sin grandes inversiones.",
     url: "https://gustavostruve.com",
     siteName: "Gustavo Struve Consultoría Integral",
     locale: "es_EC",

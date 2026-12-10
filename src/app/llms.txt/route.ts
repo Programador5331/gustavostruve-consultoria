@@ -21,6 +21,7 @@ Gustavo Struve es el consultor principal: MBA, Máster en Gerencia en Salud, má
 
 - [Consultoría Personalizada](${siteUrl}/consultoria): diagnóstico y optimización de gestión para clínicas e instituciones de salud medianas y pequeñas en Ecuador y Latinoamérica.
 - [KliniQ 24/7](${siteUrl}/kliniq): software de gestión clínica en la nube (agenda, historia clínica electrónica, facturación electrónica SRI, telemedicina). ${kliniq.pitch}
+- [Struve MKT](${site.struvemktUrl}): agencia de IA para el sector salud: webs de conversión, embudos de pacientes en redes, bots de WhatsApp con IA, CRM con IA, automatizaciones y dashboards con agentes, con protección de datos de pacientes (LOPDP) desde el diseño. Se integra con KliniQ 24/7.
 - [Productos Digitales](${siteUrl}/#productos): ebooks y formación práctica en gestión de calidad y emprendimiento.
 
 ## Contacto

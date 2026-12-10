@@ -13,6 +13,7 @@ export const site = {
   instagram: "https://www.instagram.com/gustavostruvemkt/",
   youtube: "https://www.youtube.com/@gustavostruveCI",
   location: "Quito, Ecuador",
+  struvemktUrl: "https://struvemkt.com/",
 };
 
 export const smartHospitalIndex = {
@@ -100,8 +101,16 @@ export const pillars = [
     href: "#kliniq",
   },
   {
-    id: "productos",
+    id: "struvemkt",
     tag: "03",
+    color: "violet",
+    title: "Struve MKT",
+    text: "Agencia de IA para clínicas: web que convierte, bot de WhatsApp, CRM y automatizaciones que llenan tu agenda.",
+    href: "#struvemkt",
+  },
+  {
+    id: "productos",
+    tag: "04",
     color: "amber",
     title: "Productos Digitales",
     text: "Ebooks y cursos on-demand para formarse en gestión de salud, transformación digital e inteligencia artificial.",
@@ -213,6 +222,10 @@ export const faq = [
     q: "¿Cómo funciona el precio del plan de negocios o del sistema de gestión de calidad?",
     a: "Ambos se cotizan según el alcance real de tu proyecto — tamaño de la institución, complejidad y tiempo estimado. En la reunión exploratoria definimos el alcance y en 48h recibes una propuesta con precio cerrado.",
   },
+  {
+    q: "¿Ofrecen marketing digital e inteligencia artificial para mi clínica?",
+    a: "Sí, a través de Struve MKT, nuestra agencia de IA para el sector salud: webs de conversión, embudos de pacientes en redes, bots de WhatsApp que agendan, CRM con IA, automatizaciones y agentes de IA. Todo se diseña cumpliendo la Ley Orgánica de Protección de Datos Personales (LOPDP) de Ecuador, los bots no dan consejo médico y un humano aprueba lo que llega a los pacientes. Los sistemas se instalan en 3 a 6 semanas y los precios están publicados en struvemkt.com.",
+  },
 ];
 
 export const kliniq = {
@@ -297,7 +310,7 @@ export const about = {
   bio: [
     "MBA y Máster en Gerencia en Salud, con más de 20 años de experiencia liderando operaciones en el sector salud en Ecuador y Latinoamérica.",
     "Ha ocupado cargos gerenciales en empresas de distintos sectores — salud, banca y retail — entre ellos Gerente Regional en VERIS, liderando equipos de más de 200 personas. Docente universitario en gestión de salud, formando a la próxima generación de directivos del sector.",
-    "Desde 2013 es fundador y CEO de Gustavo Struve Consultoría Integral, acompañando al sector salud y a otros sectores con metodologías modernas de gestión — mejorando resultados operativos y optimizando la relación con cada cliente que asesora.",
+    "Desde 2013 es fundador y CEO de Gustavo Struve Consultoría Integral, acompañando al sector salud y a otros sectores con metodologías modernas de gestión — mejorando resultados operativos y optimizando la relación con cada cliente que asesora. También es fundador de KliniQ 24/7, software de gestión clínica, y de Struve MKT, agencia de IA y marketing para clínicas.",
   ],
   credentials: [
     "MBA · Formación ejecutiva",
@@ -360,4 +373,27 @@ export const tutor = {
     "Excelente pregunta. Es lo que dejas de ganar al elegir una opción. Si asignas la última cama de UCI a una cirugía programada, el costo de oportunidad es el paciente de urgencias que esa cama pudo recibir. ¿Tiene sentido hasta aquí?",
   disclaimer:
     "Mateo es un asistente de inteligencia artificial: puede equivocarse. Contrasta lo que te diga con el sílabo y los materiales del módulo, y no compartas datos personales ni de pacientes en la conversación.",
+};
+
+export const struvemkt = {
+  eyebrow: "03 — Struve MKT",
+  headline: "Tu clínica, funcionando con IA.",
+  text: "Struve MKT es la agencia de IA para el sector salud: webs, embudos de pacientes, bots de WhatsApp, CRM y automatizaciones que llenan tu agenda y ordenan tu operación, con la protección de datos de salud resuelta desde el diseño.",
+  pieces: [
+    { name: "Web de conversión", text: "Un sitio rápido, pensado para que el paciente agende. Preparado para Google y para los buscadores de IA." },
+    { name: "Embudo de pacientes en redes", text: "Campañas en Meta conectadas a una landing y a un seguimiento automático por WhatsApp, medido hasta la cita." },
+    { name: "Bot de WhatsApp con IA", text: "Responde en segundos, a cualquier hora: horarios, precios, seguros y reservas. Deriva a una persona cuando hace falta." },
+    { name: "CRM con IA", text: "Todos los contactos en un solo lugar, calificados por IA y con seguimiento automático." },
+    { name: "Automatización de procesos", text: "Confirmaciones, recordatorios, encuestas y reportes que dejan de depender de tu equipo." },
+    { name: "Dashboard con agentes de IA", text: "Tus indicadores en un tablero vivo y agentes que preparan seguimientos y borradores para que tú apruebes." },
+  ],
+  guarantees: [
+    "Protección de datos de pacientes (LOPDP) desde el diseño",
+    "Bots que informan y agendan, nunca dan consejo médico",
+    "Un humano aprueba lo que llega a pacientes o mueve dinero",
+    "Integración nativa con KliniQ 24/7",
+  ],
+  cta: "Visitar Struve MKT",
+  ctaSecondary: "Agendar diagnóstico",
+  note: "Sistemas funcionando en 3 a 6 semanas. Precios publicados en struvemkt.com.",
 };

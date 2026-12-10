@@ -28,7 +28,7 @@ export function organizationSchema() {
     logo: `${baseUrl}/icon.png`,
     image: `${baseUrl}/icon.png`,
     description:
-      "Consultoría estratégica en gestión de salud para clínicas e instituciones médicas en Ecuador y Latinoamérica, con software de gestión clínica (KliniQ 24/7) y formación digital.",
+      "Consultoría estratégica en gestión de salud para clínicas e instituciones médicas en Ecuador y Latinoamérica, con software de gestión clínica (KliniQ 24/7), IA y marketing para clínicas (Struve MKT) y formación digital.",
     email: site.email,
     telephone: site.phone,
     address: {

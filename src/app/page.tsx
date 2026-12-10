@@ -6,6 +6,7 @@ import { Pillars } from "@/components/Pillars";
 import { TeamBand } from "@/components/TeamBand";
 import { Consulting } from "@/components/Consulting";
 import { Kliniq } from "@/components/Kliniq";
+import { StruveMkt } from "@/components/StruveMkt";
 import { DigitalProducts } from "@/components/DigitalProducts";
 import { About } from "@/components/About";
 import { FAQ } from "@/components/FAQ";
@@ -28,6 +29,7 @@ export default function Home() {
         <TeamBand />
         <Consulting />
         <Kliniq />
+        <StruveMkt />
         <DigitalProducts />
         <About />
         <FAQ />
