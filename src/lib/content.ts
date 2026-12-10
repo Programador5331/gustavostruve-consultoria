@@ -318,3 +318,46 @@ export const contact = {
     { num: "04", title: "Recibe tu propuesta", text: "En 48 horas tienes una propuesta personalizada con precio, alcance y próximos pasos concretos." },
   ],
 };
+
+export const tutor = {
+  agentId: "agent_3001m9ex0zbnfgebh5tc6vhspp32",
+  name: "Mateo",
+  module: "Economía y Finanzas en Salud",
+  program: "Maestría en Gerencia de Instituciones de Salud",
+  headline: "Mateo, tu tutor de Economía y Finanzas en Salud.",
+  subheadline:
+    "Habla o escríbele cuando quieras: te explica conceptos, resuelve tus dudas del módulo y te acompaña con ejemplos reales de la gestión de salud.",
+  steps: [
+    {
+      num: "01",
+      title: "Abre la conversación",
+      text: "Toca el botón de Mateo y elige llamar por voz o chatear por texto. No necesitas crear una cuenta.",
+    },
+    {
+      num: "02",
+      title: "Pregunta como en clase",
+      text: "Pídele que te explique un concepto, que te guíe en un ejercicio paso a paso o que te dé otro ejemplo hasta que lo veas claro.",
+    },
+    {
+      num: "03",
+      title: "Vuelve cuando lo necesites",
+      text: "Está disponible de día, de noche y en tus ratos libres. Cada conversación empieza de cero.",
+    },
+  ],
+  helpsWith: [
+    "Costo de oportunidad aplicado a camas, quirófanos y presupuestos",
+    "Costo-efectividad y evaluación económica de intervenciones",
+    "Modelos de aseguramiento y financiamiento en salud",
+    "Presupuestos y asignación de recursos en instituciones de salud",
+    "Fórmulas y ejercicios del módulo, explicados variable por variable",
+  ],
+  doesNotHelpWith: [
+    "Notas, revisiones de examen o actas de calificaciones",
+    "Trámites administrativos, matrículas o excepciones",
+  ],
+  exampleQuestion: "¿Qué es el costo de oportunidad en un hospital?",
+  exampleAnswer:
+    "Excelente pregunta. Es lo que dejas de ganar al elegir una opción. Si asignas la última cama de UCI a una cirugía programada, el costo de oportunidad es el paciente de urgencias que esa cama pudo recibir. ¿Tiene sentido hasta aquí?",
+  disclaimer:
+    "Mateo es un asistente de inteligencia artificial: puede equivocarse. Contrasta lo que te diga con el sílabo y los materiales del módulo, y no compartas datos personales ni de pacientes en la conversación.",
+};
