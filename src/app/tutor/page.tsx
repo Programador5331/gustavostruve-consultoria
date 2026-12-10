@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import Script from "next/script";
 import { Nav } from "@/components/Nav";
 import { Tutor } from "@/components/Tutor";
@@ -10,12 +11,17 @@ export const metadata: Metadata = {
   title: "Mateo, tutor virtual de Economía y Finanzas en Salud | Gustavo Struve",
   description:
     "Tutor virtual con IA para estudiantes del módulo de Economía y Finanzas en Salud: resuelve dudas por voz o texto con ejemplos reales de gestión de salud.",
-  alternates: {
-    canonical: "/tutor",
+  // Enlace privado para los alumnos: no se indexa ni se lista en el sitemap.
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false, noimageindex: true },
   },
 };
 
 export default function TutorPage() {
+  if (!tutor.enabled) notFound();
+
   return (
     <>
       <Nav />

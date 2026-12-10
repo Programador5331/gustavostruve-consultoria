@@ -333,6 +333,9 @@ export const contact = {
 };
 
 export const tutor = {
+  // Interruptor del tutor: mientras dure el módulo, true. Al terminar, cambiar a false
+  // y /tutor deja de existir (404) y el widget deja de cargarse. Para otra clase, volver a true.
+  enabled: true,
   agentId: "agent_3001m9ex0zbnfgebh5tc6vhspp32",
   name: "Mateo",
   module: "Economía y Finanzas en Salud",
