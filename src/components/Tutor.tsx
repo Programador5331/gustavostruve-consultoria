@@ -346,35 +346,6 @@ export function Tutor() {
           </div>
         </div>
       </section>
-
-      {/* CTA final */}
-      <section className="py-24 lg:py-32 border-t border-border">
-        <div className="mx-auto max-w-4xl px-6 lg:px-10 text-center">
-          <Reveal>
-            <div className="flex justify-center">
-              <Orb size={56} />
-            </div>
-            <h2 className="mt-8 text-4xl sm:text-5xl font-extrabold tracking-tight text-balance">
-              ¿Una duda antes del examen? Pregúntale a {tutor.name}.
-            </h2>
-            <p className="mt-5 text-text-secondary max-w-xl mx-auto">
-              Y si diriges una institución de salud y quieres aplicar estas ideas en tu operación,
-              conversemos 20 minutos.
-            </p>
-            <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-              <TalkButton />
-              <a
-                href={site.meetingUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-border-strong px-7 py-4 text-sm font-semibold text-text-primary hover:bg-surface active:scale-[0.97] transition-[background-color,transform] duration-150"
-              >
-                Agenda una llamada
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
     </>
   );
 }
